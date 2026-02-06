@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Design Pattern Tutor"
+  short_description: "Coach interactive design pattern learning"
+  default_prompt: "Teach design patterns interactively with problem-first hints and understanding checks."
